@@ -1,6 +1,17 @@
-# Getting Started with Create React App
+# SPH4U Mechanics Simulator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Physics mechanics simulator (SPH4U culminating). Built with [Create React App](https://github.com/facebook/create-react-app).
+
+**Live:** [https://adamfakir.github.io/sph4u-mechanics](https://adamfakir.github.io/sph4u-mechanics)
+
+## Git & GitHub Pages
+
+- **Remote:** `git@github.com:adamfakir/sph4u-mechanics.git`
+- Push your code: `git push -u origin master` (or `main` if your default branch is main).
+- Deploy to GitHub Pages: `npm run deploy` (builds and pushes the `build` folder to the `gh-pages` branch).
+- In the repo on GitHub: **Settings → Pages → Source:** set to **Deploy from a branch**, branch **gh-pages**, folder **/ (root)**. Save. The site will be at `https://adamfakir.github.io/sph4u-mechanics`.
+
+On Windows, if the build fails in deploy, run: `set CI=false && npm run deploy`.
 
 ## Available Scripts
 
