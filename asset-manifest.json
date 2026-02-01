@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sph4u-mechanics/static/css/main.e6c13ad2.css",
+    "main.js": "/sph4u-mechanics/static/js/main.13f4d5a1.js",
+    "static/js/453.0ed41353.chunk.js": "/sph4u-mechanics/static/js/453.0ed41353.chunk.js",
+    "index.html": "/sph4u-mechanics/index.html",
+    "main.e6c13ad2.css.map": "/sph4u-mechanics/static/css/main.e6c13ad2.css.map",
+    "main.13f4d5a1.js.map": "/sph4u-mechanics/static/js/main.13f4d5a1.js.map",
+    "453.0ed41353.chunk.js.map": "/sph4u-mechanics/static/js/453.0ed41353.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.13f4d5a1.js"
+  ]
+}
